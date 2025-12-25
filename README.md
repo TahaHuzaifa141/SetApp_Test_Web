@@ -1,36 +1,96 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Setapp Landing Page Clone
 
-## Getting Started
+Hi there! 👋 Welcome to the repository for the **Setapp Landing Page Clone**.
 
-First, run the development server:
+This project is a pixel-perfect recreation of the Setapp landing page, built with modern web technologies. The goal was to capture the clean, premium aesthetic of the original site while ensuring a fully responsive and performant user experience.
+
+## 🚀 Overview
+
+This is a Next.js application that showcases a high-fidelity implementation of a SaaS landing page. It features:
+- **Responsive Design:** Looks great on everything from mobile phones to large desktop screens.
+- **Modern UI/UX:** precise color matching, custom gradients, and floating UI elements.
+- **Component-Based Architecture:** Modular and reusable components for the Hero, Features, Journey, Reviews, and Footer sections.
+
+## 🛠️ Tech Stack
+
+I chose a robust and modern stack to build this project:
+
+- **Framework:** [Next.js 16](https://nextjs.org/) (App Router) - For server-side rendering and optimal performance.
+- **Styling:** [Tailwind CSS 4](https://tailwindcss.com/) - For rapid, utility-first styling and easy responsiveness.
+- **Icons:** [Lucide React](https://lucide.dev/) - For clean and consistent SVG icons.
+- **Utilities:** `clsx` and `tailwind-merge` for dynamic class management.
+
+## 🏁 Getting Started
+
+Follow these steps to get the project running on your local machine.
+
+### Prerequisites
+
+Make sure you have **Node.js** installed (version 18+ is recommended).
+
+### Installation
+
+1.  **Clone the repository:**
+    ```bash
+    git clone <repository-url>
+    cd test-web
+    ```
+
+2.  **Install dependencies:**
+    ```bash
+    npm install
+    ```
+
+### Running the Development Server
+
+Start the local development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Building for Production
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To create an optimized production build:
 
-## Learn More
+```bash
+npm run build
+```
 
-To learn more about Next.js, take a look at the following resources:
+And to start the production server:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📂 Project Structure
 
-## Deploy on Vercel
+Here's a quick look at how the project is organized:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+```
+test-web/
+├── app/
+│   ├── layout.tsx      # Main layout wrapper (fonts, metadata)
+│   ├── page.tsx        # Homepage assembling all sections
+│   └── globals.css     # Global styles and Tailwind imports
+├── components/
+│   ├── Hero.tsx        # Hero section with search and floating elements
+│   ├── Features.tsx    # "What you get" section with feature cards
+│   ├── Journey.tsx     # "How it works" / Journey section
+│   ├── Reviews.tsx     # User testimonials
+│   └── Footer.tsx      # Site footer and newsletter form
+├── public/             # Static assets
+└── package.json        # Project dependencies and scripts
+```
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🎨 Design Highlights
+
+- **Hero Section:** Implemented a custom search bar and floating app icons using absolute positioning.
+- **Features Grid:** Used CSS Grid for the bento-style layout of feature cards (CleanMyMac, Code Runner, Meeter).
+- **Dark Mode Aesthetic:** Carefully matched the specific dark gray background (`#1c1c1e`) used by Apple-style interfaces.
+
+---
+
+Feel free to explore the code! If you have any questions or suggestions, please let me know. Happy coding! 💻
