@@ -1,13 +1,13 @@
 import Link from 'next/link';
-import { Globe, Twitter, Facebook, Instagram, Youtube } from 'lucide-react';
+import { Globe, Twitter, Facebook, Instagram, Youtube, ArrowRight } from 'lucide-react';
 
 export default function Footer() {
   return (
-    <footer className="bg-[#fff] text-[#1c1c1e] pt-10 pb-10 px-6 relative z-10">
+    <footer className="bg-[#1c1c1e] text-white pt-10 pb-10 px-6 relative z-10 border-t border-white/10">
         <div className="max-w-6xl mx-auto">
             {/* CTA Section */}
             <div className="bg-[#FBF7EF] rounded-3xl p-10 md:p-16 mb-20 flex flex-col md:flex-row items-center justify-between gap-8 relative overflow-hidden">
-                <div className="max-w-xl z-10">
+                <div className="max-w-xl z-10 text-[#1c1c1e]">
                     <div className="w-16 h-16 mb-6 text-[#F6A96D]">
                         <svg viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12 2L2 7L12 12L22 7L12 2Z" />
@@ -49,51 +49,59 @@ export default function Footer() {
                 </div>
                 
                 <div>
-                    <h4 className="font-bold mb-4 text-gray-900">Apps</h4>
-                    <ul className="space-y-3 text-gray-500">
-                        <li><Link href="#" className="hover:text-gray-900">Mac apps</Link></li>
-                        <li><Link href="#" className="hover:text-gray-900">iOS apps</Link></li>
-                        <li><Link href="#" className="hover:text-gray-900">Collections</Link></li>
-                        <li><Link href="#" className="hover:text-gray-900">Top apps</Link></li>
-                        <li><Link href="#" className="hover:text-gray-900">New arrivals</Link></li>
+                    <h4 className="font-bold mb-4 text-white">Apps</h4>
+                    <ul className="space-y-3 text-gray-400">
+                        <li><Link href="#" className="hover:text-white">Mac apps</Link></li>
+                        <li><Link href="#" className="hover:text-white">iOS apps</Link></li>
+                        <li><Link href="#" className="hover:text-white">Collections</Link></li>
+                        <li><Link href="#" className="hover:text-white">Top apps</Link></li>
+                        <li><Link href="#" className="hover:text-white">New arrivals</Link></li>
                     </ul>
                 </div>
 
                 <div>
-                    <h4 className="font-bold mb-4 text-gray-900">Setapp</h4>
-                    <ul className="space-y-3 text-gray-500">
-                        <li><Link href="#" className="hover:text-gray-900">Pricing</Link></li>
-                        <li><Link href="#" className="hover:text-gray-900">For Teams</Link></li>
-                        <li><Link href="#" className="hover:text-gray-900">How it works</Link></li>
-                        <li><Link href="#" className="hover:text-gray-900">About us</Link></li>
-                        <li><Link href="#" className="hover:text-gray-900">Careers</Link></li>
+                    <h4 className="font-bold mb-4 text-white">Setapp</h4>
+                    <ul className="space-y-3 text-gray-400">
+                        <li><Link href="#" className="hover:text-white">Pricing</Link></li>
+                        <li><Link href="#" className="hover:text-white">For Teams</Link></li>
+                        <li><Link href="#" className="hover:text-white">How it works</Link></li>
+                        <li><Link href="#" className="hover:text-white">About us</Link></li>
+                        <li><Link href="#" className="hover:text-white">Careers</Link></li>
                     </ul>
                 </div>
 
                 <div>
-                    <h4 className="font-bold mb-4 text-gray-900">Help</h4>
-                    <ul className="space-y-3 text-gray-500">
-                        <li><Link href="#" className="hover:text-gray-900">Support Center</Link></li>
-                        <li><Link href="#" className="hover:text-gray-900">Blog</Link></li>
-                        <li><Link href="#" className="hover:text-gray-900">Contacts</Link></li>
-                        <li><Link href="#" className="hover:text-gray-900">Privacy Policy</Link></li>
-                        <li><Link href="#" className="hover:text-gray-900">Terms of Use</Link></li>
+                    <h4 className="font-bold mb-4 text-white">Help</h4>
+                    <ul className="space-y-3 text-gray-400">
+                        <li><Link href="#" className="hover:text-white">Support Center</Link></li>
+                        <li><Link href="#" className="hover:text-white">Blog</Link></li>
+                        <li><Link href="#" className="hover:text-white">Contacts</Link></li>
+                        <li><Link href="#" className="hover:text-white">Privacy Policy</Link></li>
+                        <li><Link href="#" className="hover:text-white">Terms of Use</Link></li>
                     </ul>
                 </div>
                 
                  <div className="col-span-2 lg:col-span-1">
-                    <h4 className="font-bold mb-4 text-gray-900">Stay in touch</h4>
+                    <h4 className="font-bold mb-4 text-white">Stay in touch</h4>
                      <div className="flex gap-4 mb-6">
-                        <Link href="#" className="text-gray-400 hover:text-gray-900"><Twitter className="w-5 h-5" /></Link>
-                        <Link href="#" className="text-gray-400 hover:text-gray-900"><Instagram className="w-5 h-5" /></Link>
-                        <Link href="#" className="text-gray-400 hover:text-gray-900"><Youtube className="w-5 h-5" /></Link>
-                        <Link href="#" className="text-gray-400 hover:text-gray-900"><Facebook className="w-5 h-5" /></Link>
+                        <Link href="#" className="text-gray-400 hover:text-white"><Twitter className="w-5 h-5" /></Link>
+                        <Link href="#" className="text-gray-400 hover:text-white"><Instagram className="w-5 h-5" /></Link>
+                        <Link href="#" className="text-gray-400 hover:text-white"><Youtube className="w-5 h-5" /></Link>
+                        <Link href="#" className="text-gray-400 hover:text-white"><Facebook className="w-5 h-5" /></Link>
+                    </div>
+                    
+                    <div className="mt-6">
+                        <h4 className="font-bold mb-2 text-white">Subscribe to our newsletter</h4>
+                        <div className="flex gap-2 border-b border-gray-600 pb-2">
+                            <input type="email" placeholder="Email address" className="bg-transparent border-none outline-none text-white placeholder-gray-500 w-full" />
+                            <button className="text-gray-400 hover:text-white"><ArrowRight className="w-5 h-5" /></button>
+                        </div>
                     </div>
                 </div>
             </div>
 
             {/* Bottom Bar */}
-            <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-gray-200 text-xs text-gray-500">
+            <div className="flex flex-col md:flex-row justify-between items-center pt-8 border-t border-gray-800 text-xs text-gray-500">
                 <div className="flex items-center gap-2 mb-4 md:mb-0">
                     <span>© 2025 Setapp Limited.</span>
                 </div>
