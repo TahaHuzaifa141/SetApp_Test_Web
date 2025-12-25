@@ -102,53 +102,50 @@ export default function Features() {
              </div>
 
              {/* Small Card 2 */}
-             <div className="bg-[#3B5998] rounded-3xl p-8 relative overflow-hidden min-h-[350px] group">
-                  <div className="relative z-10">
-                     <div className="w-12 h-12 bg-white/10 backdrop-blur rounded-full mb-4 flex items-center justify-center text-white border border-white/20">
-                        <Mic className="w-6 h-6" />
-                     </div>
-                     <h3 className="text-xl font-bold mb-2 text-white">Join meetings in a click</h3>
-                     <p className="text-blue-100 text-sm">Quickly access links to your meetings from menu bar</p>
+             <div className="bg-[#2D455F] rounded-3xl p-8 relative overflow-hidden min-h-[350px] group">
+                 <div className="relative z-10">
+                      <div className="w-12 h-12 bg-[#4285F4] rounded-xl mb-4 flex items-center justify-center text-white shadow-lg">
+                         <Video className="w-6 h-6" />
+                      </div>
+                      <h3 className="text-xl font-bold mb-2">Join meetings in a click</h3>
+                      <p className="text-white/70 text-sm">Get Meeter Pro to schedule all calls.</p>
                  </div>
-                 {/* Abstract UI Mockup */}
-                  <div className="absolute right-0 bottom-0 w-full md:w-[90%] h-[60%] bg-[#1c1c1e] rounded-tl-xl border border-gray-700 p-4 shadow-2xl translate-x-4 translate-y-4">
-                      {/* Fake Header */}
-                      <div className="flex items-center gap-2 mb-4 text-xs text-gray-400">
-                          <div className="w-2 h-2 rounded-full bg-gray-500"></div>
-                          <span>Meeter</span>
-                          <div className="ml-auto bg-blue-600 p-1 rounded"></div>
+                 
+                  {/* Abstract UI Mockup */}
+                 <div className="absolute left-6 right-6 bottom-[-60px] h-64 bg-[#1c1c1e] rounded-t-xl shadow-2xl p-4 border border-white/10 group-hover:bottom-[-50px] transition-all duration-500">
+                      <div className="flex justify-between items-center mb-4 border-b border-gray-800 pb-2">
+                         <span className="text-xs font-bold text-gray-400">Meeter</span>
+                         <div className="flex gap-1">
+                              <div className="w-2 h-2 rounded-full bg-gray-600"></div>
+                              <div className="w-2 h-2 rounded-full bg-gray-600"></div>
+                         </div>
                       </div>
-                      
-                      {/* Fake List */}
-                      <div className="space-y-2">
-                          <div className="flex items-center justify-between p-2 bg-gray-800 rounded border-l-2 border-gray-500">
-                              <div className="flex flex-col">
-                                  <span className="text-[8px] text-gray-400">8:45 PM</span>
-                                  <span className="text-[10px] text-gray-200">Global Design Conference</span>
-                              </div>
-                              <div className="h-4 w-12 bg-blue-600 rounded text-[6px] flex items-center justify-center text-white">Join Call</div>
-                          </div>
-                          <div className="flex items-center justify-between p-2 bg-gray-800 rounded border-l-2 border-gray-500">
-                              <div className="flex flex-col">
-                                  <span className="text-[8px] text-gray-400">2:45 PM</span>
-                                  <span className="text-[10px] text-gray-200">ThinkTank: Fix Meetings</span>
-                              </div>
-                              <div className="h-4 w-12 bg-blue-600 rounded text-[6px] flex items-center justify-center text-white">Join Call</div>
-                          </div>
+                      <div className="space-y-3">
+                         <div className="bg-[#2D2D30] p-2 rounded-lg flex justify-between items-center">
+                             <div className="text-[10px]">
+                                 <p className="text-white font-bold">Client Sync</p>
+                                 <p className="text-gray-500">10:00 - 11:00 AM</p>
+                             </div>
+                             <button className="bg-blue-600 text-white text-[10px] px-2 py-1 rounded">Join Call</button>
+                         </div>
+                          <div className="bg-[#2D2D30] p-2 rounded-lg flex justify-between items-center">
+                             <div className="text-[10px]">
+                                 <p className="text-white font-bold">Team Review</p>
+                                 <p className="text-gray-500">14:00 - 15:00 PM</p>
+                             </div>
+                             <button className="bg-blue-600 text-white text-[10px] px-2 py-1 rounded">Join Call</button>
+                         </div>
                       </div>
-                  </div>
+                 </div>
              </div>
           </div>
           
-          <div className="mt-12 text-center">
-              <Link href="#" className="inline-flex items-center text-gray-400 hover:text-white transition font-medium">
-                  View all apps <ArrowRight className="ml-2 w-4 h-4" />
-              </Link>
+          <div className="flex justify-center mt-12">
+             <Link href="#" className="flex items-center gap-2 text-gray-400 hover:text-white transition-colors text-sm font-medium">
+                 View all apps <ArrowRight className="w-4 h-4" />
+             </Link>
           </div>
-          
-           {/* Separator Line */}
-          <div className="w-full border-t border-gray-800 mt-20"></div>
        </div>
     </section>
-  )
+  );
 }
