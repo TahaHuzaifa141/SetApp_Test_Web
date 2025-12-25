@@ -1,6 +1,7 @@
 import Hero from "@/components/Hero";
 import Features from "@/components/Features";
 import Journey from "@/components/Journey";
+import Reviews from "@/components/Reviews";
 
 export default function Home() {
   return (
@@ -8,6 +9,7 @@ export default function Home() {
       <Hero />
       <Features />
       <Journey />
+      <Reviews />
       {/* Other sections will go here */}
     </main>
   );
